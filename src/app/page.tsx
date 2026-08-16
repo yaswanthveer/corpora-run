@@ -56,29 +56,34 @@ export default function Home() {
       <section className="bg-primary py-20 md:py-32">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
-            <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
+            <div className="flex flex-col justify-center">
+              <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
                 5000+
               </div>
               <p className="text-xl font-medium mb-1">HOURS</p>
               <p className="text-muted text-lg">Egocentric data collected</p>
-            
-            <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
+            </div>
+            <div className="flex flex-col justify-center">
+              <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
                 1000+
               </div>
               <p className="text-xl font-medium mb-1">HOURS</p>
               <p className="text-muted text-lg">Egocentric video narrated</p>
-            
-            <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
+            </div>
+            <div className="flex flex-col justify-center">
+              <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
                 REAL
               </div>
               <p className="text-xl font-medium mb-1">REAL-WORLD WORK</p>
               <p className="text-muted text-lg">Collected and processed for AI</p>
-            
-            <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
+            </div>
+            <div className="flex flex-col justify-center">
+              <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
                 SCALE
               </div>
               <p className="text-xl font-medium mb-1">SCALABLE WORKFORCE</p>
               <p className="text-muted text-lg">Ready for immediate deployment</p>
+            </div>
           </div>
         </div>
       </section>

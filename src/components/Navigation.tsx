@@ -34,7 +34,7 @@ export function Navigation() {
             <img
               src="/brand/corporarun.png"
               alt="Corpora Run"
-              className="h-10 md:h-12 w-auto invert dark:invert-0"
+              className="h-10 md:h-12 w-auto "
             />
           </Link>
 
