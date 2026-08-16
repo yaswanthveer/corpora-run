@@ -80,7 +80,7 @@ export default function Home() {
       </section>
 
       {/* 5.3 Brand Statement */}
-      <section className="bg-inverse text-inverse py-32 md:py-48 flex items-center justify-center">
+      <section className="bg-inverse text-content-inverse py-20 md:py-48 flex items-center justify-center">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <FadeUp>
             <span className="block text-sm font-semibold tracking-widest text-muted uppercase mb-8">
@@ -97,9 +97,9 @@ export default function Home() {
       </section>
 
       {/* 5.4 Proof / Stats */}
-      <section className="bg-primary py-32 md:py-40">
+      <section className="bg-primary py-20 md:py-32">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-16 md:gap-8 mb-32">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 md:gap-8">
             <FadeUp delay={0.1}>
               <div className="text-[clamp(3rem,6vw,5.5rem)] font-bold tracking-tighter tabular-nums leading-none mb-4">
                 <CountUpNumber end={5000} suffix="+" />
@@ -165,7 +165,7 @@ export default function Home() {
       </section>
 
       {/* Services Section */}
-      <section className="bg-inverse text-inverse py-24 md:py-40">
+      <section className="bg-inverse text-content-inverse py-24 md:py-40">
         <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-16 lg:gap-24">
             <FadeUp>
@@ -264,7 +264,7 @@ export default function Home() {
       </section>
 
       {/* Final CTA */}
-      <section className="bg-inverse text-inverse py-20 md:py-48 flex items-center justify-center text-center">
+      <section className="bg-inverse text-content-inverse py-20 md:py-48 flex items-center justify-center text-center">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
           <FadeUp>
             <h2 className="text-[clamp(3rem,6vw,5rem)] font-bold leading-[1.05] tracking-tighter text-content-inverse mb-6 md:mb-8">
